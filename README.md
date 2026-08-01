@@ -5,19 +5,19 @@ Agent skills for creators, from [Ash Harris](https://orgrowth.ai). Install one c
 ## Install
 
 ```bash
-npx skills add Ashley-Harris/creator-skills
+npx skills add Ash-Harris/creator-skills
 ```
 
 To pick a single skill instead of all of them:
 
 ```bash
-npx skills add Ashley-Harris/creator-skills --skill carousel-generator
+npx skills add Ash-Harris/creator-skills --skill carousel-generator
 ```
 
 To see what's in here without installing anything:
 
 ```bash
-npx skills add Ashley-Harris/creator-skills --list
+npx skills add Ash-Harris/creator-skills --list
 ```
 
 Prefer to read before you run? Every file here is plain text. Browse `skills/` and read the `SKILL.md` you care about; that file *is* the skill, and the only code that ever executes is the export script sitting next to it.
